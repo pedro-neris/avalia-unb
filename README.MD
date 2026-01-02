@@ -1,9 +1,18 @@
+<h2> Autores</h2>
+
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/aadriellyy" target="_blank"><img style="border-radius: 50%;" src="https://github.com/aadriellyy.png" width="100px;" alt="Lucas Issamu"/><br /><sub><b>Adrielly Lima</b></sub></a><br /></td>
+    <td align="center"><a href="https://github.com/hashimotz07" target="_blank"><img style="border-radius: 50%;" src="https://https://github.com/hashimotz07.png" width="100px;" alt="Lucas Issamu"/><br /><sub><b>Lucas Issamu</b></sub></a><br /></td>
+    <td align="center"><a href="https://github.com/pedro-neris" target="_blank"><img style="border-radius: 50%;" src="https://github.com/pedro-neris.png" width="100px;" alt="Pedro Neris"/><br /><sub><b>Pedro Neris </b></sub></a><br /></td>
+</table>
+
 # AvaliaUnB
 
 Este projeto, desenvolvido para fins acadêmicos, implementa um sistema de avaliação acadêmica desenvolvido em Java para gerenciamento de avaliações de professores e disciplinas, visando trabalhar conceitos de Programação Orientada a Objetos e boas práticas de código, além de integração de uma aplicação com um banco de dados em MySQL. A interface gráfica foi desenvolvida utilizando Java Swing. A IDE Netbeans foi a principal utilizada. 
 
 ## Integração com o banco de dados
-A interface gráfica utiliza as classes DAO para se comunicar com o banco de dados: as telas chamam métodos presentes nas classes DAO desejadas, passando argumentos, e os métodos DAO executam queries para o banco de dados. Como o projeto roda localmente (não é uma aplicação Web), todas as requisições são feitas internamente na aplicação. 
+A interface gráfica utiliza as classes DAO para se comunicar com o banco de dados: as telas chamam métodos presentes nas classes DAO desejadas, passando argumentos, e os métodos DAO executam queries para o banco de dados. Como o projeto roda localmente, todas as requisições são feitas internamente na aplicação. 
 
 ## Tecnologias Utilizadas
 
@@ -46,9 +55,4 @@ O sistema possui um arquivos com seeding automático que popula as tabelas com d
 - **Professores:** Carregados automaticamente via [`SeedingProfs.java`](src/seeding/SeedingProfs.java)
 
 
-## 👥 Autores
-
-- **Lucas** - *Desenvolvimento inicial*
-- **Pedro** - *Interface e funcionalidades*
-- **Lima** - *Módulos de avaliação*
 

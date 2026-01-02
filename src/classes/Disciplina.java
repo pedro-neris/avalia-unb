@@ -106,7 +106,6 @@ public class Disciplina {
         ArrayList <Double> avaliacoes = new ArrayList<Double>();
         ArrayList <Professor> rankingProfessores = new ArrayList <Professor>();
         for (Professor i : this.listaProfessores) {
-              System.out.println(i.getNome());
             avaliacoes.add(i.mediaAvaliacao());
         }
         Collections.sort(avaliacoes);
